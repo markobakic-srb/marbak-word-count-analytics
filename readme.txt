@@ -4,7 +4,7 @@ Tags: word count, content audit, taxonomy, post types
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable Tag: 1.0.0
+Stable Tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ The plugin focuses on simplicity, accuracy, and useful reporting rather than unn
 
 == Features ==
 
-- Dashboard with total words, posts counted, and average words per item
+- Overview with total words, posts counted, average words per item, and top content groups
 - Report by post type (including custom post types)
 - Report by taxonomy term (categories, tags, and custom taxonomies)
 - Quick date range filters (Last 7 Days, Last 30 Days, Last 12 Months)
@@ -30,6 +30,7 @@ The plugin focuses on simplicity, accuracy, and useful reporting rather than unn
 - Optional inclusion of post excerpts
 - Optional shortcode stripping before counting
 - Clean and lightweight admin interface
+- Reports are generated only after clicking Apply Filters, which improves the first-load experience on larger sites
 
 == Use Cases ==
 
@@ -51,7 +52,7 @@ Marbak Word Count Analytics is useful for:
 
 = What content is counted? =
 
-Version 1.0.0 counts words from the main WordPress post content. Optionally, post excerpts can be included.
+Version 1.0.1 counts words from the main WordPress post content. Optionally, post excerpts can be included.
 
 = Are custom post types supported? =
 
@@ -63,7 +64,7 @@ Yes. All public taxonomies assigned to included post types are analyzed.
 
 = Does it count ACF or custom fields? =
 
-No. Version 1.0.0 focuses on native WordPress content fields only.
+No. Version 1.0.1 focuses on native WordPress content fields only.
 
 = Why does one post appear in multiple taxonomy totals? =
 
@@ -71,12 +72,20 @@ If a post belongs to multiple taxonomy terms, its word count is included in each
 
 == Screenshots ==
 
-1. Dashboard overview with total words and averages
+1. Overview screen with site-wide summary
 2. Post Types report table
 3. Taxonomies report table
 4. Settings screen
 
 == Changelog ==
+
+= 1.0.1 =
+* Improved first-run experience by generating reports only after clicking Apply Filters
+* Renamed Dashboard tab to Overview
+* Added clearer first-run guidance and explanatory text for report tabs
+* Improved admin UI clarity and report navigation
+* Improved large-site performance by avoiding automatic initial site scan
+* Minor cleanup and compatibility improvements
 
 = 1.0.0 =
 * Initial release
@@ -91,5 +100,5 @@ If a post belongs to multiple taxonomy terms, its word count is included in each
 
 == Upgrade Notice ==
 
-= 1.0.0 =
-Initial release.
+= 1.0.1 =
+Maintenance release with UX improvements, first-run performance improvements, and compatibility cleanup.
